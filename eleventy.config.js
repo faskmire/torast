@@ -78,7 +78,7 @@ export default async function(eleventyConfig) {
 			language: "en",
 			title: "Torast",
 			subtitle: "something pithy",
-			base: "https://fask.pages.dev/",
+			base: "https://torast.pages.dev/",
 			author: {
 				name: "Vance Stapley"
 			}
