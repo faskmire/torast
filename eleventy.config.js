@@ -76,7 +76,7 @@ export default async function(eleventyConfig) {
 		},
 		metadata: {
 			language: "en",
-			title: "Sand in the Mire",
+			title: "Torast",
 			subtitle: "something pithy",
 			base: "https://fask.pages.dev/",
 			author: {
