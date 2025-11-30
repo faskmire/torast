@@ -7,7 +7,8 @@ const eleventyNavigation = {
 # About
 
 ## Torast Speculative Evolution Project
-* By
+
+*By*
 
 This is probably a work of fiction.
 
